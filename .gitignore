@@ -1,0 +1,34 @@
+# To keep a folder's contents, use "!":
+!README.md
+
+# Don't include the data (downloaded genomes, annotations, and Illumina and Nanopore sequence data)
+data/*
+
+# To keep the READMEs, apparently I need to unignore and then reignore ALL subfolders and their contents  
+!data/Am-americanum/
+data/Am-americanum/*
+!data/Am-americanum/raw-reads/
+data/Am-americanum/raw-reads/*
+!data/Am-americanum/trimmed-reads/
+data/Am-americanum/trimmed-reads/*
+
+!data/Rh-microplus/
+data/Rh-microplus/*
+!data/Rh-microplus/raw-reads/
+data/Rh-microplus/raw-reads/*
+!data/Rh-microplus/trimmed-reads/
+data/Rh-microplus/trimmed-reads/*
+
+# Don't include the folder for analyses run files and outputs
+analyses/*
+
+# Unignoring and reignoring to keep the READMEs
+!analyses/busco/
+analyses/busco/*
+
+!analyses/fastqc/
+analyses/fastqc/*
+
+# Blanket statement to keep all README.md files in order to preserve folder structure 
+# **/ is needed for READMEs at any depth 
+!**/README.md
