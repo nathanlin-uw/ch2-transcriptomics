@@ -5,19 +5,19 @@
 data/*
 
 # To keep the READMEs, apparently I need to unignore and then reignore ALL subfolders and their contents  
-!data/Am-americanum/
-data/Am-americanum/*
-!data/Am-americanum/raw-reads/
-data/Am-americanum/raw-reads/*
-!data/Am-americanum/trimmed-reads/
-data/Am-americanum/trimmed-reads/*
+!data/RNAseq-Am-americanum/
+data/RNAseq-Am-americanum/*
+!data/RNAseq-Am-americanum/raw-reads/
+data/RNAseq-Am-americanum/raw-reads/*
+!data/RNAseq-Am-americanum/trimmed-reads/
+data/RNAseq-Am-americanum/trimmed-reads/*
 
-!data/Rh-microplus/
-data/Rh-microplus/*
-!data/Rh-microplus/raw-reads/
-data/Rh-microplus/raw-reads/*
-!data/Rh-microplus/trimmed-reads/
-data/Rh-microplus/trimmed-reads/*
+!data/RNAseq-Rh-microplus/
+data/RNAseq-Rh-microplus/*
+!data/RNAseq-Rh-microplus/raw-reads/
+data/RNAseq-Rh-microplus/raw-reads/*
+!data/RNAseq-Rh-microplus/trimmed-reads/
+data/RNAseq-Rh-microplus/trimmed-reads/*
 
 # Don't include the folder for analyses run files and outputs
 analyses/*
